@@ -1,3 +1,2 @@
----
 
-*QuickPass Wiki | Open doors to new experiences.*
+**QuickPass Wiki** | *Open doors to new experiences*.
