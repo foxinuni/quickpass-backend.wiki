@@ -24,7 +24,7 @@ The detailed database structure showing the relationship between users, events, 
 * Accommodation: Holds information about the accommodation related to an event, such as address and type (house or not).
 * Logs: Tracks user actions within events (e.g., entry and exit times).
 * States: Defines the current state of the user concerning an event or booking.
-* ![db](https://github.com/user-attachments/assets/edc505a5-be21-4940-ab90-d77daedd91d2)
+![db](https://github.com/user-attachments/assets/edc505a5-be21-4940-ab90-d77daedd91d2)
 
 ## Deployment Diagram
 
