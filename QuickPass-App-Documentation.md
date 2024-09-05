@@ -30,9 +30,9 @@ The detailed database structure showing the relationship between users, events, 
 
 The QuickPass system architecture includes:
 
-Cellphone Device (MobileApp.apk): Used by users to book events and unlock doors.
-Desktop Device (Admin Page): Used by admins to manage the system via the web browser interface.
-Backend Server: Hosts the backend API and PostgresDB database in a Docker environment to handle requests and store data.
+* Cellphone Device (MobileApp.apk): Used by users to book events and unlock doors.
+* Desktop Device (Admin Page): Used by admins to manage the system via the web browser interface.
+* Backend Server: Hosts the backend API and PostgresDB database in a Docker environment to handle requests and store data.
 
 ![image](https://github.com/user-attachments/assets/ec8b65aa-72df-44a0-b510-13899e689c07)
 
