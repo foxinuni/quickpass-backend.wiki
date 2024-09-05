@@ -1,4 +1,4 @@
-### Story Name: Register events and reservations
+## Story Name: Register events and reservations
 - **Story Number**: 1
 - **Dependencies**: None
 - **Postconditions**: Information is loaded into the database
@@ -9,7 +9,7 @@
     - Based solely on the Excel file, Users, Events, Reservations, accommodations, and the relationships between them should be registered.
     - **Validation**: Unit tests for information extraction and writing to the backend, integrated tests with frontend to verify correct Excel file submission.
 
-### Story Name: View events
+## Story Name: View events
 - **Story Number**: 2
 - **Dependencies**: 1
 - **Postconditions**: Information about registered events is displayed.
@@ -18,7 +18,7 @@
     - Information for each event should be displayed (name, start_date, end_date, address).
     - **Validation**: Unit tests for reading the events with the specified fields.
 
-### Story Name: View users by event
+## Story Name: View users by event
 - **Story Number**: 3
 - **Dependencies**: 2
 - **Postconditions**: All users registered for a specific event are displayed.
@@ -29,7 +29,7 @@
     - The option to "invite" should only be enabled for users with "registered" status.
     - **Validation**: Unit tests to confirm the reading of users with the specified fields, and integrated tests to confirm that the "invite" option is only enabled for users with the "registered" status.
 
-#### Story Name: Send invitations to event
+## Story Name: Send invitations to event
 - **Story Number**: 4
 - **Dependencies**: 3
 - **Postconditions**: Invitation email is sent to the user.
@@ -41,7 +41,7 @@
     - It should be possible to send invitations to multiple users in one request.
     - **Validation**: Unit tests to confirm that the email action is triggered for the specified user. Functional integrated tests to confirm that the email is sent to the selected users from the frontend, and that the emails are correctly associated with the corresponding event, as well as ensuring that the download link works correctly.
 
-### Story Name: View reservations
+## Story Name: View reservations
 - **Story Number**: 5
 - **Dependencies**: 1
 - **Postconditions**: Registered reservations are displayed.
@@ -50,7 +50,7 @@
     - The following information must be displayed for each reservation (entry_date, exit_date, address, user_email).
     - **Validation**: Unit tests for correct reading of the information, as well as handling the specified fields.
 
-### Story Name: Send invitations to reservations
+## Story Name: Send invitations to reservations
 - **Story Number**: 6
 - **Dependencies**: 5
 - **Postconditions**: Invitation email is sent to the user.
@@ -60,7 +60,7 @@
     - The email should specify the reservation it refers to by sharing the entry and exit dates, as well as the address.
     - **Validation**: Unit tests to verify that the email can be sent. Functional integrated tests to confirm that the email is sent to the selected user from the frontend, and that the email contains all the required information along with a valid link to the application.
 
-### Story Name: View sessions
+## Story Name: View sessions
 - **Story Number**: 7
 - **Dependencies**: None
 - **Postconditions**: All registered sessions are displayed.
@@ -69,7 +69,7 @@
     - The following information must be displayed for each session (user_email, user_number, phone_model, is_active).
     - **Validation**: Unit tests for correct reading of the information and handling the specified fields.
 
-### Story Name: Action on session
+## Story Name: Action on session
 - **Story Number**: 8
 - **Dependencies**: 7
 - **Postconditions**: The session's status is changed.
@@ -78,7 +78,7 @@
     - The session should be modified with the new value, which can only be one of two: active or inactive.
     - **Validation**: Unit tests to validate the correct update of the session.
 
-### Story Name: Register in the application
+## Story Name: Register in the application
 - **Story Number**: 9
 - **Dependencies**: None
 - **Postconditions**: A new inactive session is created for the device-user.
@@ -91,7 +91,7 @@
     - If the user was registered, they are informed that they will be able to use the application once their session is authorized.
     - **Validation**: Unit tests to validate the correct creation of the session with the received information, integrated tests to confirm that the IMEI and phone model information is obtained from the device, and that the created session is registered with that information.
 
-### Story Name: View ongoing events and reservations
+## Story Name: View ongoing events and reservations
 - **Story Number**: 10
 - **Dependencies**: 9
 - **Postconditions**: The user's ongoing events and reservations are displayed.
@@ -101,7 +101,7 @@
     - For each event/reservation, there should be an option to "enter" or "exit," and the displayed option should be selected according to the user's current status (i.e., if the user is inside, the displayed option should be "exit").
     - **Validation**: Unit tests to confirm the correct reading of the events/reservations with filters for user, date, and confirmed status. Integrated tests to verify that the correct option ("enter" or "exit") is displayed based on the user's current recorded status.
 
-### Story Name: View my events
+## Story Name: View my events
 - **Story Number**: 11
 - **Dependencies**: 9
 - **Postconditions**: The user's events are displayed.
@@ -112,7 +112,7 @@
     - Only for events with "INVITED" status should there be a "confirm" option for the user to select.
     - **Validation**: Unit tests to verify correct reading with the specified fields. Integrated tests to confirm that the "confirm" option only appears for events with the "INVITED" status.
 
-### Story Name: View my reservations
+## Story Name: View my reservations
 - **Story Number**: 12
 - **Dependencies**: 9
 - **Postconditions**: The user's reservations are displayed.
@@ -123,7 +123,7 @@
     - Only for reservations with "INVITED" status should there be a "confirm" option for the user to select.
     - **Validation**: Unit tests to verify correct reading with the specified fields. Integrated tests to confirm that the "confirm" option only appears for reservations with the "INVITED" status.
 
-### Story Name: Confirm attendance
+## Story Name: Confirm attendance
 - **Story Number**: 13
 - **Dependencies**: 12 and/or 11
 - **Postconditions**: The user's attendance for the event or reservation is confirmed.
@@ -132,7 +132,7 @@
     - The status should be updated so that the event or reservation appears in the "ongoing" section once it begins, allowing the user to enter.
     - **Validation**: Unit tests to verify that the status is updated for the specified event or reservation.
 
-### Story Name: Entry and exit
+## Story Name: Entry and exit
 - **Story Number**: 14
 - **Dependencies**: 10
 - **Postconditions**: The user's status with respect to an ongoing event or reservation is updated.
