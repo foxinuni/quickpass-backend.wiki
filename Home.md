@@ -1,4 +1,4 @@
-# QuickPass Wiki Home
+# QuickPass Wiki
 
 Welcome to the **QuickPass** Wiki, your go-to resource for everything related to the QuickPass application. QuickPass simplifies event access by allowing users to manage their event bookings and unlock doors using their mobile devices.
 
