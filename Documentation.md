@@ -36,4 +36,15 @@ The QuickPass system architecture includes:
 
 ![image](https://github.com/user-attachments/assets/ec8b65aa-72df-44a0-b510-13899e689c07)
 
+## API Endpoints
+
+The backend API interacts with both the mobile app and admin panel. Below are key API endpoints:
+
+| Endpoint            | Method | Description                 |
+|---------------------|--------|-----------------------------|
+| `/api/users`        | GET    | Retrieve list of users       |
+| `/api/events`       | GET    | Retrieve list of events      |
+| `/api/bookings`     | POST   | Create a new booking         |
+| `/api/bookings/:id` | DELETE | Delete a booking by ID       |
+
 
