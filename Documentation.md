@@ -10,7 +10,7 @@ The core system is designed using Object-Oriented principles and consists of sev
 * Event: A specific instance of an occasion with a date, time, and location.
 * Booking: A user's reservation for an event, including entry and exit times.
 * Accommodation: The venue or house associated with the event or booking.
-* The diagram below shows the relationship between these entities.
+The diagram below shows the relationship between these entities.
 
 ![image](https://github.com/user-attachments/assets/58035d9c-849e-4c93-9553-d4ba318dcbb2)
 
